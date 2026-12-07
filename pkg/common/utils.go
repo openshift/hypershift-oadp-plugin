@@ -11,7 +11,7 @@ import (
 
 	hyperv1 "github.com/openshift/hypershift/api/hypershift/v1beta1"
 	"github.com/sirupsen/logrus"
-	veleroapiv1 "github.com/vmware-tanzu/velero/pkg/apis/velero/v1"
+	veleroapiv1 "github.com/velero-io/velero/pkg/apis/velero/v1"
 
 	apiextensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
 	"sigs.k8s.io/controller-runtime/pkg/client"
