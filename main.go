@@ -3,7 +3,7 @@ package main
 import (
 	"github.com/openshift/hypershift-oadp-plugin/pkg/core"
 	"github.com/sirupsen/logrus"
-	"github.com/vmware-tanzu/velero/pkg/plugin/framework"
+	"github.com/velero-io/velero/pkg/plugin/framework"
 )
 
 func configureLogger(logger logrus.FieldLogger) logrus.FieldLogger {
