@@ -11,10 +11,10 @@ require (
 	github.com/openshift/hypershift/api v0.0.0-20261009141408-b36dd9034f72
 	github.com/sirupsen/logrus v1.10.2
 	github.com/velero-io/velero v1.18.1
-	k8s.io/api v0.37.2
-	k8s.io/apiextensions-apiserver v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	k8s.io/api v0.37.3
+	k8s.io/apiextensions-apiserver v0.37.3
+	k8s.io/apimachinery v0.37.3
+	k8s.io/client-go v0.37.3
 	sigs.k8s.io/controller-runtime v0.25.2
 )
 
